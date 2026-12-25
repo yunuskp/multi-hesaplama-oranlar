@@ -1,0 +1,33 @@
+{
+  "surum": 2,
+  "guncelleme": "2026-12-25",
+  "kira": [
+    { "yil": 2026, "ay": 12, "oran": 31.13 }
+  ],
+  "bordro": [
+    {
+      "yil": 2026, "asgariBrut": 33030, "sgkTavan": 297270, "dilimlerKesin": true,
+      "dilimler": [
+        { "ust": 190000, "oran": 0.15 },
+        { "ust": 400000, "oran": 0.20 },
+        { "ust": 1500000, "oran": 0.27 },
+        { "ust": 5300000, "oran": 0.35 },
+        { "oran": 0.40 }
+      ]
+    },
+    {
+      "yil": 2027, "asgariBrut": 42966, "sgkTavan": 386694, "dilimlerKesin": false,
+      "dilimler": [
+        { "ust": 240000, "oran": 0.15 },
+        { "ust": 500000, "oran": 0.20 },
+        { "ust": 1900000, "oran": 0.27 },
+        { "ust": 6700000, "oran": 0.35 },
+        { "oran": 0.40 }
+      ]
+    }
+  ],
+  "kidemTavani": [
+    { "yil": 2026, "ay": 1, "tutar": 64948.77 },
+    { "yil": 2026, "ay": 7, "tutar": 73729.87 }
+  ]
+}
